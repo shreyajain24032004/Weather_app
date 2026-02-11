@@ -1,5 +1,4 @@
-🌦️ Weather App
-The Weather App is a simple and interactive application that provides real-time weather information for any location. It allows users to check current weather conditions, temperature, humidity, wind speed, and other essential climate details in a clean and user-friendly interface.
+🌦️Weather App is a simple and interactive application that provides real-time weather information for any location. It allows users to check current weather conditions, temperature, humidity, wind speed, and other essential climate details in a clean and user-friendly interface.
 This application helps users stay updated with accurate weather forecasts and plan their activities accordingly.
 
 📖 Introduction
